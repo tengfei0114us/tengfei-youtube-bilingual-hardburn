@@ -1,6 +1,6 @@
 # youtube-bilingual-hardburn
 
-> 仓库 · Repo: https://github.com/tengfei0114us/youtube-bilingual-hardburn
+> 仓库 · Repo: https://github.com/tengfei0114us/tengfei-youtube-bilingual-hardburn
 
 把英文视频配上中英双语字幕、直接烧进画面的工具。下下来就是一个带字幕的视频文件，手机、电脑、断网、发给别人，走到哪看到哪。
 
@@ -24,7 +24,7 @@
 用 Claude Code 的话，clone 到 skills 目录：
 
 ```bash
-git clone https://github.com/tengfei0114us/youtube-bilingual-hardburn ~/.claude/skills/youtube-bilingual-hardburn
+git clone https://github.com/tengfei0114us/tengfei-youtube-bilingual-hardburn ~/.claude/skills/youtube-bilingual-hardburn
 ```
 
 然后丢给它一个视频链接、说一句"把这个做成中英双语"就行，剩下的它按 `SKILL.md` 一步步走。
